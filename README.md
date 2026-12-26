@@ -1,6 +1,6 @@
 # Exact order gaps and rounded lengths from wire prices in arithmetic tensor geometry
 
-Stephanie Alexander · PDT
+Stephanie Alexander
 
 Two successive substitutions give words $x$ and $y$. Put them together as $xy$ or $yx$. A statistic built from six distances can distinguish the two orders at every tick, even when rounding it gives exactly the same integer for both. For the Padovan substitution, the ratio between successive differences is the **plastic number**. The same ratio can be measured independently from the prices of distributing a bit at three sites.
 
