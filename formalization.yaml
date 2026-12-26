@@ -74,6 +74,26 @@ sources:
     relationship: "background"
     location: "Definition of 2-binomial equivalence"
     note: "The ordered statistic here is a weighted sum of scattered pairs. No avoidance theorem is invoked."
+  - title: "Pure discrete spectrum in substitution tiling spaces"
+    authors: ["Marcy Barge", "Sonja Štimac", "R. F. Williams"]
+    id: "https://doi.org/10.3934/dcds.2013.33.579"
+    type: "article"
+    location: "Discrete and Continuous Dynamical Systems 33 (2013), 579–597, Corollary 3.3"
+    relationship: "background"
+    note: >-
+      This spectral criterion uses the balanced pair algorithm on ab and ba.
+      The order law here compares weighted pair sums on two concatenations.
+  - title: "The Pisot substitution conjecture via edit exponents"
+    authors: ["Andrew Best", "Yuval Peres"]
+    id: "https://hexagonmath.org/2612.00557v1"
+    type: "preprint"
+    location: "6 December 2026, Section 1.2, equations (1.1) and (1.2), Theorem 2"
+    relationship: "background"
+    note: >-
+      For the Padovan seed 0, the two words here are the images of 01 and 10
+      compared in their general estimate for transposed letters. They bound
+      the count of tiles without a match. Our statistic uses ordered pairs
+      and geometric prices and gives uniform rounding for all legal inputs.
 related_formalizations:
   - id: "https://github.com/stalex444/chiral-padovan-histories"
     relationship: "other"
