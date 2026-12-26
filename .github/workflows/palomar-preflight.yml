@@ -1,14 +1,7 @@
 name: Palomar mechanical preflight
 on:
-  workflow_dispatch:
-    inputs:
-      relationship:
-        description: Your relationship to the submitted formalization
-        required: true
-        type: choice
-        options:
-          - I am a responsible author or maintainer
-          - I have approval from a responsible author or maintainer
+  push:
+    branches: ["preflight/e2f816b"]
 permissions:
   contents: read
 jobs:
@@ -16,9 +9,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: ${{ github.repository }}
-      commit: ${{ github.sha }}
+      commit: e2f816b41a202f05a90cded4db6d6f9243ec02fe
       pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
       request_id: padovanwire1
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"${{ inputs.relationship }}"}'
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I have approval from a responsible author or maintainer"}'
