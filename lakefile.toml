@@ -1,0 +1,101 @@
+name = "padovan_wire_prices"
+defaultTargets = ["Solution", "Challenge", "Axioms"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "PdtChirality"
+
+[[lean_lib]]
+name = "Recovery"
+
+[[lean_lib]]
+name = "Area"
+globs = ["Area", "Area.+"]
+
+[[lean_lib]]
+name = "OrderRecord"
+
+[[lean_lib]]
+name = "PdtMorphic"
+
+[[lean_lib]]
+name = "PdtFamilyBoundaries"
+
+[[lean_lib]]
+name = "InverseTickCount"
+
+[[lean_lib]]
+name = "ClockSelection"
+
+[[lean_lib]]
+name = "WindowCount"
+
+[[lean_lib]]
+name = "OneReading"
+
+[[lean_lib]]
+name = "RecordSpace"
+
+[[lean_lib]]
+name = "HigherSpace"
+
+[[lean_lib]]
+name = "ExactRecorder"
+
+[[lean_lib]]
+name = "LocalSpread"
+
+[[lean_lib]]
+name = "PriceGap"
+
+[[lean_lib]]
+name = "ProfilePrice"
+
+[[lean_lib]]
+name = "OuterRate"
+
+[[lean_lib]]
+name = "TwoReadings"
+
+[[lean_lib]]
+name = "ErrorPrice"
+
+[[lean_lib]]
+name = "PairTable"
+
+[[lean_lib]]
+name = "RankWitness"
+
+[[lean_lib]]
+name = "TemporalRank"
+
+[[lean_lib]]
+name = "AdjacentWindows"
+
+[[lean_lib]]
+name = "ConeSupply"
+
+[[lean_lib]]
+name = "WordSupply"
+
+[[lean_lib]]
+name = "TapEntropy"
+
+[[lean_lib]]
+name = "SupplyBoundary"
+
+[[lean_lib]]
+name = "WireStability"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Axioms"

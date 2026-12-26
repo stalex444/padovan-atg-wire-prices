@@ -1,0 +1,6 @@
+info: Axioms.lean:4:0: 'PadovanPrices.prediction_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:5:0: 'PadovanPrices.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:6:0: 'PadovanPrices.price_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:7:0: 'PadovanPrices.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:8:0: 'PadovanPrices.order_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:9:0: 'PadovanPrices.uniform_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]

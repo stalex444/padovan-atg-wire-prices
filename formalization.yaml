@@ -1,0 +1,143 @@
+version: "v0.4"
+project:
+  name: "Exact order gaps and rounded lengths from wire prices in arithmetic tensor geometry"
+  description: >-
+    For the substitution on d ≥ 2 letters sending i to i+1 and the final
+    letter to 01, take all contiguous factors of all iterates of 0. A single
+    positive iterate whose length determines the next length on this entire
+    language exists exactly for d = 2 and d = 3. Assign a fixed planar vector
+    to each letter. Use the vector sums of successive full tiles as two steps
+    and price one shared bit at the resulting three sites by the half-perimeter
+    rule of arithmetic tensor geometry. Among the predictive systems, only
+    d = 3 admits bounded prices with a tick at which deleting any one site
+    reduces the price. For every such cubic assignment, six distances fix
+    an ordered pair sum. On a nonempty legal input its values on the two
+    orders of successive substituted words differ strictly at every tick.
+    The ratio of consecutive differences equals both the plastic number and
+    a ratio recovered from the geometric prices. Nevertheless, both values
+    converge uniformly in absolute error to the later word's length. Rounding
+    gives this integer for every input from tick 88 onward. The cutoff is
+    sufficient and the calculation uses exact distances.
+  authors: ["Stephanie Alexander"]
+  responsible_maintainers: ["Stephanie Alexander"]
+  license: "MIT"
+classification:
+  arxiv: ["math.DS", "math.CO"]
+  msc2020: ["37B10", "68R15", "11R06"]
+sources:
+  - title: "Arithmetic tensor geometry"
+    authors: ["OpenAI"]
+    id: "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L175-L191"
+    location: "Definition of the half-perimeter and the weight of a shared index in the introduction"
+    type: "preprint"
+    relationship: "adapts"
+    note: >-
+      The geometric objective specializes the planar shared-index price to
+      one bit and three sites. This project supplies the substitution model,
+      the noncollinearity requirement and the reconstruction. The preprint
+      does not state the six results compared here.
+  - title: "Simultaneous adelic comparison and arithmetic tensor geometry"
+    authors: ["OpenAI"]
+    id: "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex"
+    location: "Free local taps and convex hull copying at lines 1751–1770, supply at lines 2756–2759"
+    type: "preprint"
+    relationship: "adapts"
+    note: >-
+      The finite tap interface specializes the zero-increment question.
+      A concrete finite entropy model proves the functional prediction
+      statement. No general result about all tensor prices is assumed.
+  - title: "Balances for fixed points of primitive substitutions"
+    authors: ["Boris Adamczewski"]
+    id: "https://doi.org/10.1016/S0304-3975(03)00092-6"
+    type: "article"
+    location: "Theoretical Computer Science 307 (2003), 47–75"
+    relationship: "background"
+    note: "Background for balance and spectral growth. The present argument counts joint ranges of lengths."
+  - title: "Diffraction of a model set with complex windows"
+    authors: ["Michael Baake", "Uwe Grimm"]
+    id: "arXiv:1904.08285"
+    type: "article"
+    location: "The plastic number substitution and internal space"
+    relationship: "background"
+    note: "Background for the same ternary substitution. No diffraction result is required."
+  - title: "On additive complexity of infinite words"
+    authors: ["Graham Banero"]
+    id: "arXiv:1209.4691"
+    type: "preprint"
+    relationship: "background"
+    location: "Abstract and discussion of bounded additive complexity and slope"
+    note: "Weighted factor sums motivate comparing two ranges of image lengths. The present proof includes its own sliding-window and common-slope argument."
+  - title: "Avoiding 2-binomial squares and cubes"
+    authors: ["M. Rao", "M. Rigo", "P. Salimov"]
+    id: "arXiv:1310.4743"
+    type: "preprint"
+    relationship: "background"
+    location: "Definition of 2-binomial equivalence"
+    note: "The ordered statistic here is a weighted sum of scattered pairs. No avoidance theorem is invoked."
+related_formalizations:
+  - id: "https://github.com/stalex444/chiral-padovan-histories"
+    relationship: "other"
+    note: "The prefix recurrence problem is related through the substitution. Its bound is not used here."
+  - id: "PALOMAR-2026-09-01-000012"
+    relationship: "builds-on"
+    note: "The included PdtMorphic and PdtFamilyBoundaries modules provide the earlier family development."
+  - id: "PALOMAR-2026-11-28-000094"
+    relationship: "builds-on"
+    note: "The included InverseTickCount module provides the higher-degree root construction."
+  - id: "Stephanie Alexander, 25 December 2026, direct supply and planar wire stability research code"
+    relationship: "adapts"
+    note: >-
+      Standalone port of the Lean 4.31 project, bringing its complete
+      dependency chain into the module system. The present statements
+      use direct determination on the whole language. The package
+      contains all proof modules, including the word and signed-area arguments.
+  - id: "https://github.com/stalex444/padovan-record-stability"
+    relationship: "other"
+    note: "Same substitution. That project concerns prefix separation and disturbance thresholds."
+status:
+  scope: >-
+    Six statements. The only placeholders are the six declarations
+    intentionally left to be matched in Challenge. No solution holes.
+    Exact Euclidean distances, fixed letter vectors, all legal factors,
+    an absolute error guarantee and both concatenation orders. The strict
+    order law excludes the empty word. The tick 88 bound is sufficient.
+    No sharp waiting time is asserted.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI GPT-6"]
+      framework: "Codex"
+      tool_setup: >-
+        Stephanie Alexander directed the investigation of Padovan records
+        and the price of sharing information. Codex developed the argument
+        using earlier project modules, wrote and ported Lean proofs, drafted
+        the text and metadata, added the exact order and rounding proofs,
+        compiled the code, wrote the example and checked the exports.
+      prompting_notes: >-
+        The research question asked whether arithmetic tensor geometry
+        selects the plastic number over the golden ratio for stable records
+        without fitted parameters.
+  notes: "The submission concerns conditional mathematical theorems. No numerical experiment is used as a premise."
+review:
+  status: "unreviewed"
+  reviewers: []
+  notes: "Local automated checks only. No independent human review or claim of priority."
+fidelity:
+  divergences: >-
+    We use the half-perimeter definition and a finite model of information
+    supply. The choice of additive placement, the strict inequalities at a
+    common tick and the ordered sum are additional model choices. The
+    results prove no unconditional selection by arithmetic tensor geometry,
+    no stability to inexact wire prices and no recovery of an unknown word.
+alignment:
+  namespace: "PadovanPrices"
+  statements:
+    - {source: "README, Prediction", lean: "PadovanPrices.prediction_degrees", module: "Solution", status: "proved"}
+    - {source: "README, Classification", lean: "PadovanPrices.classification", module: "Solution", status: "proved"}
+    - {source: "README, Price law", lean: "PadovanPrices.price_law", module: "Solution", status: "proved"}
+    - {source: "README, Reconstruction", lean: "PadovanPrices.reconstruction", module: "Solution", status: "proved"}
+    - {source: "README, Order law", lean: "PadovanPrices.order_law", module: "Solution", status: "proved"}
+    - {source: "README, Uniform rounding", lean: "PadovanPrices.uniform_rounding", module: "Solution", status: "proved"}

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PadovanPrices.prediction_degrees",
+    "PadovanPrices.classification",
+    "PadovanPrices.price_law",
+    "PadovanPrices.reconstruction",
+    "PadovanPrices.order_law",
+    "PadovanPrices.uniform_rounding"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

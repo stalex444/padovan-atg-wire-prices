@@ -1,0 +1,105 @@
+ℹ [8931/8969] Built PdtMorphic (2.2s)
+info: PdtMorphic.lean:445:0: 'PDT.Morphic.morphic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtMorphic.lean:446:0: 'PDT.Morphic.goldenRatio_morphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtMorphic.lean:447:0: 'PDT.Morphic.plasticNumber_morphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtMorphic.lean:448:0: 'PDT.Morphic.plasticNumber_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtMorphic.lean:449:0: 'PDT.Morphic.one_lt_plasticNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8932/8969] Built Recovery (3.2s)
+⚠ [8933/8969] Built Challenge (3.2s)
+warning: Challenge.lean:133:8: declaration uses `sorry`
+warning: Challenge.lean:138:8: declaration uses `sorry`
+warning: Challenge.lean:144:8: declaration uses `sorry`
+warning: Challenge.lean:154:8: declaration uses `sorry`
+warning: Challenge.lean:175:8: declaration uses `sorry`
+warning: Challenge.lean:186:8: declaration uses `sorry`
+✔ [8935/8969] Built WindowCount (3.3s)
+ℹ [8936/8969] Built PdtFamilyBoundaries (2.8s)
+info: PdtFamilyBoundaries.lean:775:0: 'PDT.FamilyBoundaries.family_root_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:776:0: 'PDT.FamilyBoundaries.family_root_strict_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:777:0: 'PDT.FamilyBoundaries.family_morphic_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:778:0: 'PDT.FamilyBoundaries.no_unit_circle_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:779:0: 'PDT.FamilyBoundaries.family_le_mahlerMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:780:0: 'PDT.FamilyBoundaries.family_measure_eq_iff_pisot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:781:0: 'PDT.FamilyBoundaries.siegel_conditional_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:782:0: 'PDT.FamilyBoundaries.Q_lt_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:783:0: 'PDT.FamilyBoundaries.no_primitive_cube_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:784:0: 'PDT.FamilyBoundaries.b3_lt_three_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:785:0: 'PDT.FamilyBoundaries.b3_pisot_not_morphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:786:0: 'PDT.FamilyBoundaries.psi_real_root_sq_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:787:0: 'PDT.FamilyBoundaries.psi_pisot_not_morphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:788:0: 'PDT.FamilyBoundaries.quartic_conj_norm_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtFamilyBoundaries.lean:789:0: 'PDT.FamilyBoundaries.Q_not_pisot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8937/8969] Built PdtChirality (5.8s)
+info: PdtChirality.lean:523:0: 'PDT.Padovan.S_nil' does not depend on any axioms
+info: PdtChirality.lean:524:0: 'PDT.Padovan.S_cons' does not depend on any axioms
+info: PdtChirality.lean:525:0: 'PDT.Padovan.one_le_length_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:526:0: 'PDT.Padovan.length_s_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:527:0: 'PDT.Padovan.length_S_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:528:0: 'PDT.Padovan.good_tail' depends on axioms: [propext]
+info: PdtChirality.lean:529:0: 'PDT.Padovan.okPair_of_okLast' depends on axioms: [propext]
+info: PdtChirality.lean:530:0: 'PDT.Padovan.good_append' depends on axioms: [propext]
+info: PdtChirality.lean:531:0: 'PDT.Padovan.good_s' depends on axioms: [propext]
+info: PdtChirality.lean:532:0: 'PDT.Padovan.good_S' depends on axioms: [propext]
+info: PdtChirality.lean:533:0: 'PDT.Padovan.good_iter' depends on axioms: [propext, Quot.sound]
+info: PdtChirality.lean:534:0: 'PDT.Padovan.good_getElem' depends on axioms: [propext]
+info: PdtChirality.lean:535:0: 'PDT.Padovan.every_a_followed_by_b' depends on axioms: [propext, Quot.sound]
+info: PdtChirality.lean:536:0: 'PDT.Padovan.not_good_ac' depends on axioms: [propext]
+info: PdtChirality.lean:537:0: 'PDT.Padovan.ac_not_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:538:0: 'PDT.Padovan.iterate_five' does not depend on any axioms
+info: PdtChirality.lean:539:0: 'PDT.Padovan.ca_factor' does not depend on any axioms
+info: PdtChirality.lean:540:0: 'PDT.Padovan.chirality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:541:0: 'PDT.Padovan.infix_append_split' depends on axioms: [propext, Quot.sound]
+info: PdtChirality.lean:542:0: 'PDT.Padovan.prefix_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:543:0: 'PDT.Padovan.infix_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:544:0: 'PDT.Padovan.F5_short' does not depend on any axioms
+info: PdtChirality.lean:545:0: 'PDT.Padovan.F5_closed' depends on axioms: [propext]
+info: PdtChirality.lean:546:0: 'PDT.Padovan.mem_F5_of_infix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:547:0: 'PDT.Padovan.factors_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:548:0: 'PDT.Padovan.F5_no_palindrome' does not depend on any axioms
+info: PdtChirality.lean:549:0: 'PDT.Padovan.palindrome_has_small_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PdtChirality.lean:550:0: 'PDT.Padovan.no_long_palindromic_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8938/8969] Built InverseTickCount (3.3s)
+info: InverseTickCount.lean:829:0: 'InverseTick.root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InverseTickCount.lean:830:0: 'InverseTick.outside_proportion_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InverseTickCount.lean:831:0: 'InverseTick.forward_pisot_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InverseTickCount.lean:832:0: 'InverseTick.inside_unique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InverseTickCount.lean:833:0: 'InverseTick.inverse_tick_pisot_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InverseTickCount.lean:834:0: 'InverseTick.psi_inverse_tick_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InverseTickCount.lean:835:0: 'InverseTick.golden_both_ways' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InverseTickCount.lean:836:0: 'InverseTick.family_lt_mahlerMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8939/8969] Built Area.Cuts (2.4s)
+✔ [8940/8969] Built Area.Geometry (3.8s)
+✔ [8941/8969] Built Area.Minimum (3.3s)
+✔ [8942/8969] Built Area.Signals (2.1s)
+✔ [8943/8969] Built Area (2.1s)
+✔ [8944/8969] Built Area.Settling (2.0s)
+✔ [8945/8969] Built OrderRecord (2.3s)
+✔ [8946/8969] Built ClockSelection (3.2s)
+✔ [8947/8969] Built HigherSpace (2.2s)
+✔ [8948/8969] Built OneReading (2.2s)
+✔ [8949/8969] Built RecordSpace (2.1s)
+✔ [8950/8969] Built ExactRecorder (1.0s)
+✔ [8951/8969] Built LocalSpread (2.2s)
+✔ [8952/8969] Built OuterRate (2.9s)
+✔ [8953/8969] Built PriceGap (1.0s)
+✔ [8954/8969] Built ProfilePrice (2.1s)
+✔ [8955/8969] Built TwoReadings (2.2s)
+✔ [8956/8969] Built ErrorPrice (1.9s)
+✔ [8957/8969] Built PairTable (2.0s)
+✔ [8958/8969] Built RankWitness (2.0s)
+✔ [8959/8969] Built TemporalRank (1.0s)
+✔ [8960/8969] Built AdjacentWindows (2.0s)
+✔ [8961/8969] Built ConeSupply (2.0s)
+✔ [8962/8969] Built WordSupply (1.9s)
+✔ [8963/8969] Built TapEntropy (2.2s)
+✔ [8964/8969] Built SupplyBoundary (2.2s)
+✔ [8965/8969] Built WireStability (2.3s)
+✔ [8966/8969] Built Solution (1.0s)
+ℹ [8968/8969] Built Axioms (1.7s)
+info: Axioms.lean:4:0: 'PadovanPrices.prediction_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:5:0: 'PadovanPrices.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:6:0: 'PadovanPrices.price_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:7:0: 'PadovanPrices.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:8:0: 'PadovanPrices.order_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Axioms.lean:9:0: 'PadovanPrices.uniform_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8969 jobs).

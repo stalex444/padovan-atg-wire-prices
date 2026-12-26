@@ -1,0 +1,138 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage{amsmath,amssymb,booktabs,xcolor,geometry,hyperref}
+\geometry{top=.72in,bottom=.82in,left=.92in,right=.92in,footskip=.42in}
+\definecolor{ink}{HTML}{142D42}\definecolor{teal}{HTML}{016C68}\definecolor{slate}{HTML}{425F74}
+\definecolor{mist}{HTML}{EAF6F3}\definecolor{rust}{HTML}{A54323}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Exact order gaps and rounded lengths from wire prices in arithmetic tensor geometry},pdfauthor={Stephanie Alexander}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.052}\raggedbottom
+\newcommand{\sect}[1]{\par\vspace{4pt}{\large\bfseries\color{teal}#1\par}\nobreak\vspace{-4pt}}
+\newcommand{\topline}[2]{\noindent{\small\color{teal}STEPHANIE ALEXANDER \quad / \quad #1\hfill #2 \enspace / \enspace 04}\par\vspace{-5pt}{\color{teal}\rule{\linewidth}{.65pt}}\par\vspace{3pt}}
+\newcommand{\panel}[1]{\par\begingroup\setlength{\fboxsep}{10pt}\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup}
+\newcommand{\footnotehere}[1]{\vfill{\small\color{slate}#1\par}}
+\newcommand{\titleline}[1]{{\LARGE\bfseries #1\par}\vspace{1pt}}
+\newcommand{\block}[1]{{\color{teal}\textbf{#1}}}
+\newcommand{\join}{\mathbin{\Vert}}
+\newcommand{\len}{\ell}
+\begin{document}
+\color{ink}\topline{25 DECEMBER 2026}{01}
+\titleline{Exact order gaps and rounded lengths from wire prices in arithmetic tensor geometry}
+{\color{slate}Stephanie Alexander \enspace $\cdot$ \enspace Combinatorics on words and symbolic dynamics}
+\sect{Two different readings give the same integer}
+Take the substitution $0\mapsto1$, $1\mapsto2$, $2\mapsto01$. Start with the single letter $0$. At tick $n$ write $x=S^n(0)$ and $y=S^{n+1}(0)$. At tick 12, $y$ has 28 letters. An ordered sum $B$, defined on page 3, gives different values when we join these same two blocks in opposite orders.
+
+\begin{center}
+\setlength{\unitlength}{1pt}
+\begin{picture}(430,100)
+\color{teal}\put(12,47){\line(1,0){406}}
+\color{ink}
+\put(12,41){\line(0,1){12}}\put(215,38){\line(0,1){18}}\put(418,41){\line(0,1){12}}
+\put(12,27){\makebox(0,0){\small 27.5}}\put(215,25){\makebox(0,0){\bfseries 28}}\put(418,27){\makebox(0,0){\small 28.5}}
+\color{rust}
+\put(145.2,47){\makebox(0,0){\Large$\bullet$}}\put(145.2,48){\line(0,1){35}}\put(137,83){\makebox(0,0)[r]{\small$B(yx)\simeq 27.828138$}}
+\color{teal}
+\put(173,47){\makebox(0,0){\Large$\bullet$}}\put(173,47){\line(0,1){19}}\put(181,66){\makebox(0,0)[l]{\small$B(xy)\simeq 27.896615$}}
+\put(215,5){\makebox(0,0){\small All values in $[27.5,28.5)$ round to 28.}}
+\end{picture}
+\end{center}
+\panel{\textbf{The order difference has an exact scale.} For every qualifying cubic assignment and every nonempty legal word $w$, let $D_n(w)=B(xy)-B(yx)$ with $x=S^n(w)$ and $y=S^{n+1}(w)$. At every tick,
+\[
+D_n(w)>0,\qquad
+\frac{D_n(w)}{D_{n+1}(w)}=\sqrt{\frac{H_n}{H_{n+1}}}=\rho,\qquad \rho^3=\rho+1,\quad \rho>1 .
+\]
+The $H_n$ use only the prices of sharing one bit at the sites of two successive full tiles. The difference depends on the input. Its ratio does not.}
+\sect{A uniform guarantee}
+For \emph{every} legal input, both readings round to the later length at all ticks from 88 onward. This includes words of unbounded length. The example succeeds earlier. We make no claim that 88 is the earliest universal tick.
+
+The real readings remain strictly ordered for nonempty inputs even after their rounded values agree. Detecting the difference at late times requires increasingly fine resolution.
+\footnotehere{The six statements and proof modules accompany this note. Decimal displays are rounded. The example is reproducible with \texttt{examples/orders.py} using arithmetic in $\mathbb Z[\rho]$.}
+
+\newpage\topline{PREDICTION AND PLACEMENT}{02}
+\titleline{Which substitutions qualify?}
+\sect{The same question for every alphabet size}
+Fix $d\ge2$. On the letters $0,\ldots,d-1$, the substitution $S$ advances every letter by one, except that the last letter becomes the word $01$. The tiles $W_i=S^i(0)$ start with $d$ singletons and obey
+\[
+W_{n+d}= W_n W_{n+1}.
+\]
+A legal word is a contiguous factor of any tile, including the empty word. Its displayed integer at tick $n$ is $F_n(w)=\len(S^{n+1}(w))$, where $\len$ denotes length.
+
+\block{1. Prediction.} Some tick $a$ has the following property for every pair of legal words $w,w'$:
+\[
+F_a(w)=F_a(w')\quad\Longrightarrow\quad F_{a+1}(w)=F_{a+1}(w').
+\]
+Such a tick exists exactly for $d=2,3$. It must work for every input length at once. There is no separate label for the original length.
+
+\sect{What arithmetic tensor geometry supplies}
+In OpenAI's \href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex\#L175-L191}{\emph{Arithmetic tensor geometry}}, the price of sharing a single bit at planar sites is half the perimeter of their convex hull. A segment costs its length. We apply this rule to a particular placement.
+
+Give each letter $i$ a fixed planar vector $v_i$. Write $X_n$ for the vector sum over $W_n$. At tick $n$ use the sites $0,X_n,X_n+X_{n+1}$. Their pairwise distances are $a=\|X_n\|$, $b=\|X_{n+1}\|$ and $c=\|X_n+X_{n+1}\|$. The joint price is $P_n=(a+b+c)/2$.
+\panel{\textbf{A placement qualifies} if $P_n$ stays bounded over all ticks and, at some one tick, $P_n>\max(a,b,c)$. At that tick removing any site lowers the price. This is precisely noncollinearity. No upper budget or positive margin is specified.}
+
+\block{2. Classification.} Prediction and the existence of a qualifying placement hold together exactly when $d=3$. For $d=2$ the Fibonacci recurrence makes $\det(X_0,X_n)=\mathrm{Fib}_n\det(X_0,X_1)$. Bounded prices force all the steps onto one line. For $d=3$ one witness is
+\[
+v_0=(1,0),\qquad v_1=(-\rho,1),\qquad v_2=(1,-\rho).
+\]
+The determinant of the first two vectors is one. Substitution estimates bound all the prices.
+
+\footnotehere{The companion \href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex\#L1751-L1770}{paper on simultaneous adelic comparison} permits free copies within a convex hull. Requiring three essential sites and adopting the additive placement are extra assumptions. The two papers impose no such selection rule.}
+
+\newpage\topline{THE TWO PRICE CALCULATIONS}{03}
+\titleline{How geometry fixes the record}
+\sect{The rate from successive triangles}
+\block{3. Price law.} For a qualifying cubic assignment form
+\[
+H_n=4 P_n(P_n-a)(P_n-b)(P_n-c).
+\]
+By Heron's formula $H_n=g_n^2$, with $g_n=\det(X_n,X_{n+1})$. The tile recurrence gives $g_{n+3}=g_n-g_{n+2}$. For $q=1/\rho$, the residual $s_n=g_{n+1}-qg_n$ satisfies
+\[
+s_n=(1-\rho)s_{n+4}+(1-q)s_{n+5}.
+\]
+The sum of the absolute coefficients is $\rho-q<1$. The price bound makes $s$ bounded. Taking the supremum of absolute values forces $s=0$. Hence $g_{n+1}=qg_n$. One noncollinear tick implies $H_n>0$ for every tick and $\sqrt{H_n/H_{n+1}}=\rho$.
+
+\sect{The weights from six labelled distances}
+Use the six pairwise distances of the four points $0,v_0,v_1,v_2$. Polarization gives the matrix $G$. Take its minors using rows 0 and 1.
+\[
+G_{ij}=\tfrac12\big(\|v_i\|^2+\|v_j\|^2-\|v_i-v_j\|^2\big),\qquad
+M_{ij}=G_{0i}G_{1j}-G_{0j}G_{1i}.
+\]
+Here $M_{ij}=\det(v_0,v_1)\det(v_i,v_j)$ and $M_{01}=g_0^2>0$. The price law gives
+\[
+k_{ij}=\frac{M_{ij}}{M_{01}},\qquad
+(k_{01},k_{12},k_{20})=(1,1/\rho,\rho).
+\]
+The diagonal entries vanish and $k_{ji}=-k_{ij}$. An invertible linear change of coordinates multiplies both determinants in the ratio by the same factor. The weights therefore survive reflection as well as shearing and stretching. The letter labels specify their order.
+
+\panel{\textbf{4. Reconstruction.} On a word $z=z_1\ldots z_m$ form
+\[
+ B(z)=\sum_{1\le i<j\le m} k_{z_i z_j}.
+\]
+Assume prediction and a qualifying placement. Given any $\varepsilon>0$, one $N$ works for all $n\ge N$ and all legal $w$. Both $B(xy)$ and $B(yx)$ differ from $\len(y)$ by less than $\varepsilon$, with $x=S^n(w)$ and $y=S^{n+1}(w)$.}
+
+\footnotehere{The statistic uses the ordered letters as well as the distances. It does not decode an unknown word from six prices. The argument concerns exact data and gives no error tolerance for the supplied distances.}
+
+\newpage\topline{EXACT ORDER AND FINITE RESOLUTION}{04}
+\titleline{What remains after rounding?}
+\sect{Order survives in the exact statistic}
+\block{5. Order law.} The two concatenations have the same letter counts. In $B(xy)-B(yx)$, pairs internal to $x$ or $y$ cancel. Only the cross terms remain. Use the witness on page 2, since page 3 gives the same weights for all qualifying assignments. If $V(w)=(u,v)$ is its vector sum, then
+\[
+ V(Sw)=(-\rho u-qv,u),\qquad
+ E(w)=\det(V(w),V(Sw))=u^2+\rho uv+qv^2.
+\]
+This form is positive definite. The proof uses integer descent on the letter counts to exclude $(u,v)=(0,0)$ for every nonempty word. Substitution has determinant $q$, so
+\[
+D_n(w)=2q^n E(w).
+\]
+Thus the gap between the two orders is multiplied by $q$ at each step, giving the price ratio on page 1. For the empty word both readings vanish.
+
+\sect{A bound independent of the input}
+\block{6. Uniform rounding.} The factor estimates in the Lean development give
+\[
+ \max\big\{|B(xy)-\len(y)|,\ |B(yx)-\len(y)|\big\}
+ \le 5280(9/10)^n .
+\]
+They follow by bounding residuals and area corrections on prefixes, then taking differences of prefixes and controlling the extra determinant. The bound at $n=88$ is about $0.496563$, strictly below $1/2$. Rounding either value by $\lfloor B+1/2\rfloor$ now returns $\len(y)$. The exact order law and this upper bound describe different quantities.
+\sect{Where the proof belongs}
+The higher-degree prediction obstruction uses weighted factor counts. A linear bound on the number of distinct length pairs would force bounded variation at each fixed length and a common slope. Two expanding roots with different moduli preclude that slope. The argument transfers to later ticks by controlling the ends of substituted blocks.
+
+This connects \href{https://arxiv.org/abs/1209.4691}{additive complexity}, \href{https://doi.org/10.1016/S0304-3975(03)00092-6}{substitution balance} and \href{https://arxiv.org/abs/1310.4743}{scattered pairs}. The \href{https://arxiv.org/abs/1904.08285}{plastic substitution} has a separate history in diffraction theory. See the repository for the full proof guide and references.
+\footnotehere{Stephanie Alexander directed the research. OpenAI Codex developed the formalization and exposition with earlier project modules. The six statements have been checked locally in Lean. No independent human review or priority claim is implied.}
+\end{document}
